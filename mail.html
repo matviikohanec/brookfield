@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Секретна сторінка</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #image {
+            max-width: 80%;
+            max-height: 80%;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <img id="image" src="shafchyk.png" alt="Шафчик">
+
+    <script>
+    const image = document.getElementById("image");
+
+    image.addEventListener("click", function() {
+
+        const sound = new Audio("sminanie-bumagi.mp3");
+        sound.play();
+
+        image.src = "lystok.png";
+        image.style.cursor = "default";
+    });
+</script>
+    
+
+</body>
+</html>
