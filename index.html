@@ -71,9 +71,8 @@ input.addEventListener("input", function () {
 
         } else if (this.value === "6037") {
 
-            const msg = document.getElementById("message");
-
-msg.innerText = "Тимчасово пошта не працює";
+            window.location.href = "mail.html";
+            
 
 setTimeout(() => {
     msg.innerText = "";
